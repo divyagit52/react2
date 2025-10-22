@@ -1,0 +1,15 @@
+.title{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+
+    border-radius: 20px;
+    font-size: 20px;
+    color: aqua;
+}
+.btn{
+    border: 10px;
+    font-size: 10px;
+    color: antiquewhite;
+}
